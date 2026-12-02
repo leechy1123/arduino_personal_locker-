@@ -1,0 +1,2 @@
+document.querySelector('[data-print]')?.addEventListener('click',()=>window.print());
+document.getElementById('copy-code')?.addEventListener('click',async()=>{const text=document.getElementById('source-code').textContent;const status=document.getElementById('copy-status');try{await navigator.clipboard.writeText(text);status.textContent='코드를 복사했습니다.';}catch{status.textContent='복사 권한이 없습니다. 전체 코드를 펼쳐 선택하거나 파일을 다운로드하세요.';}});
